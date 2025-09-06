@@ -69,7 +69,7 @@
                 android:textColorHighlight="@color/cardview_dark_background"
                 tools:ignore="MissingConstraints"
                 tools:layout_editor_absoluteX="20dp"
-                tools:layout_editor_absoluteY="213dp" />h
+                tools:layout_editor_absoluteY="213dp" />
 
 
         </LinearLayout>
